@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitPaw: Pricing &amp; Break-Even Analysis — Raya Sattem</title>
+<meta name="description" content="Cost analysis, pricing, and break-even project for a mock Shark Tank pitch, built for an accounting course.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="../index.html" class="site-name">Raya Sattem</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../about.html">About</a>
+      <a href="../resume.html">Resume</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <a href="../portfolio.html" class="project-back">← Back to portfolio</a>
+    <span class="project-tag">Accounting Course · Mock Shark Tank</span>
+    <h1>FitPaw: Pricing &amp; Break-Even Analysis</h1>
+    <p>A group project built around a fake product pitch: a wearable health and heart-rate tracker for dogs, priced and costed out like a real Shark Tank submission.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 16px;">
+  <div class="wrap">
+
+    <div class="project-stat-grid">
+      <div class="project-stat">
+        <span class="num">$50</span>
+        <span class="label">Sales price per unit</span>
+      </div>
+      <div class="project-stat">
+        <span class="num">$19</span>
+        <span class="label">Contribution margin per unit</span>
+      </div>
+      <div class="project-stat">
+        <span class="num">$450</span>
+        <span class="label">Total fixed costs per month</span>
+      </div>
+      <div class="project-stat">
+        <span class="num">~24 units</span>
+        <span class="label">Break-even point per month</span>
+      </div>
+    </div>
+
+    <div class="project-columns" style="margin-top: 56px;">
+      <div>
+        <h2>The assignment</h2>
+        <p>For this accounting course project, my group had to invent a fake product and build a full pitch around it, as if we were presenting to investors on Shark Tank. That meant writing an executive summary, product, marketing, and operations sections, and building a complete cost worksheet to back up our pricing, all graded against a detailed rubric covering everything from our break-even math to our final product commercial.</p>
+
+        <p>We came up with <strong>FitPaw</strong>, a collar that works like an Apple Watch for dogs, tracking health and heart rate and connecting to an app on your phone. My role on the team was researching what similar products were priced at by competitors, which fed directly into how we set our own pricing and built out the cost analysis.</p>
+
+        <h2>The numbers behind it</h2>
+        <p>Using our cost worksheet, we broke FitPaw's unit economics down to specific line items: a $20 fitness tracker component, a $5 collar strap, and $6 in solar panel materials made up the variable cost per unit, alongside labor for attaching the tracker and solar panels. Against a $50 sales price, that gave us a $19 contribution margin per unit. With $450 in monthly fixed costs (rent, advertising, and depreciation), our break-even point worked out to roughly 24 units sold per month.</p>
+
+        <h2>What I'd do differently</h2>
+        <div class="retro-block">
+          <p>Looking back, I'd redesign FitPaw to be hybrid-powered instead of solar-only. Not every dog owner can realistically keep a collar in direct sunlight, so pairing solar charging with a standard rechargeable battery would make the product work for a lot more real dog owners, not just the ones who can guarantee sun exposure.</p>
+        </div>
+      </div>
+
+      <aside>
+        <div class="side-panel">
+          <h3>Deliverables</h3>
+          <ul class="deliverables-list">
+            <li>Executive summary</li>
+            <li>Product, marketing &amp; operations sections</li>
+            <li>Full cost worksheet</li>
+            <li>Contribution margin &amp; break-even analysis</li>
+            <li>Cost-volume-profit (CVP) graph</li>
+            <li>Product commercial</li>
+          </ul>
+        </div>
+        <div class="side-panel">
+          <h3>Files</h3>
+          <p style="margin: 0 0 12px; font-size: 0.92rem; color: var(--text-muted);">The full cost worksheet, including the CVP breakdown behind these numbers.</p>
+          <a href="../files/fitpaw-cost-worksheet.xlsx" download class="btn btn-outline" style="width: 100%; justify-content: center;">Download Excel file</a>
+        </div>
+      </aside>
+    </div>
+
+    <div style="margin-top: 56px;">
+      <h2 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; margin-bottom: 16px;">The commercial</h2>
+      <!-- Video file: projects/media/fitpaw-commercial.mp4. This file is fairly large (~75MB); if page load speed becomes an issue on GitHub Pages, consider uploading it to YouTube (unlisted) and swapping this <video> tag for an embedded iframe instead. -->
+      <video class="project-video" controls preload="metadata">
+        <source src="media/fitpaw-commercial.mp4" type="video/mp4">
+        Your browser doesn't support embedded video. <a href="media/fitpaw-commercial.mp4">Download the commercial</a> instead.
+      </video>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Raya Sattem</p>
+    <div class="footer-links">
+      <a href="mailto:raysat113@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/raya-sattem" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

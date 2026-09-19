@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Raya Sattem</title>
+<meta name="description" content="Get in touch with Raya Sattem by email or LinkedIn.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="site-name">Raya Sattem</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header page-header-invert">
+  <div class="wrap">
+    <h1>Let's connect</h1>
+    <p>The fastest way to reach me is email or LinkedIn — I'd love to hear from you.</p>
+  </div>
+</section>
+
+<section class="section contact-section">
+  <div class="wrap">
+
+    <div class="contact-row">
+      <h2>Email</h2>
+      <p>The quickest way to reach me directly.</p>
+      <a href="mailto:raysat113@gmail.com">raysat113@gmail.com →</a>
+    </div>
+
+    <div class="contact-row">
+      <h2>LinkedIn</h2>
+      <p>Connect with me or see my full professional history.</p>
+      <a href="https://www.linkedin.com/in/raya-sattem" target="_blank" rel="noopener">linkedin.com/in/raya-sattem →</a>
+    </div>
+
+    <div class="contact-row">
+      <h2>Resume</h2>
+      <p>Download a copy to keep for your records.</p>
+      <a href="files/raya-sattem-resume.pdf" download>Download PDF →</a>
+    </div>
+
+    <p class="contact-note">Always open to conversations about marketing, sales, or any internship opportunities!</p>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Raya Sattem</p>
+    <div class="footer-links">
+      <a href="mailto:raysat113@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/raya-sattem" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

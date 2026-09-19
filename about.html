@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Raya Sattem</title>
+<meta name="description" content="About Raya Sattem, a Marketing student at the University of Kansas with a certificate in Professional Selling.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="site-name">Raya Sattem</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <h1>About</h1>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 8px;">
+  <div class="wrap">
+    <div class="about-layout">
+      <div class="about-photo">
+        <!-- About photo: swap images/raya-about.jpg for the new professional headshot once it's ready -->
+        <img src="images/raya-about.jpg" alt="Raya Sattem presenting her Honors research on studying abroad in Costa Rica">
+      </div>
+      <div class="about-copy">
+        <p>I'm Raya Sattem, a junior at the University of Kansas studying Marketing with a certificate in Professional Selling. I'm originally from a small town in Nebraska, and coming to KU as an out-of-state student gave me the chance to try new things and get involved in what I actually love.</p>
+
+        <p>I got into marketing because I want to help people market their business in a way they're proud of, a way that brings them success doing what they're passionate about. I added the sales certificate because I like talking to people. I don't want to be behind a desk all day; I want to be out working directly with real people and real businesses. My faith is a big part of who I am, and it's where my values of genuineness and real connection come from. I try to bring effort and hard work into everything I do because of that, which is part of why I stay so involved outside the classroom.</p>
+
+        <p>That involvement includes being one of 15 Sales Program Ambassadors chosen out of 700 applicants university-wide, a member of KU's Marketing Club and Women's Business Club, and a member of Chi Omega. I also spent time on a mission trip this year that meant a lot to me, and faith and church continue to be a steady part of my life outside of school.</p>
+
+        <p>At the core of it, I bring genuine care, real hard work, and a love for connecting with people to everything I do, whether that's a classroom project, in a business scenario, or a conversation with someone new.</p>
+
+        <div class="btn-row" style="margin-top: 32px;">
+          <a href="resume.html" class="btn btn-primary">View my resume</a>
+          <a href="contact.html" class="btn btn-outline">Get in touch</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Raya Sattem</p>
+    <div class="footer-links">
+      <a href="mailto:raysat113@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/raya-sattem" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

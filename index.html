@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raya Sattem — Marketing &amp; Professional Selling</title>
+<meta name="description" content="Raya Sattem is a Marketing student at the University of Kansas with a certificate in Professional Selling. View her resume, projects, and contact info.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="site-name">Raya Sattem</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="hero-eyebrow">Marketing Junior · University of Kansas</p>
+      <h1>Marketing and sales built on genuine connection.</h1>
+      <p class="lede">I'm a Marketing student at the University of Kansas with a certificate in Professional Selling. I strive to build real relationships that help businesses succeed at what they're already passionate about.</p>
+      <div class="btn-row">
+        <a href="resume.html" class="btn btn-primary">View my resume</a>
+        <a href="mailto:raysat113@gmail.com" class="btn btn-outline">Email me</a>
+        <a href="https://www.linkedin.com/in/raya-sattem" class="btn btn-outline" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <!-- Headshot: replace images/raya-headshot.jpg with an updated photo any time -->
+      <img src="images/raya-headshot.jpg" alt="Portrait of Raya Sattem">
+    </div>
+  </div>
+</section>
+
+<section class="highlights">
+  <div class="wrap">
+    <div class="highlight">
+      <span class="num">3.98</span>
+      <span class="label">Overall GPA, KU Honors Program</span>
+    </div>
+    <div class="highlight">
+      <span class="num">1 of 15</span>
+      <span class="label">Selected as a KU Sales Program Ambassador from a pool of 700 applicants</span>
+    </div>
+    <div class="highlight">
+      <span class="num">2028</span>
+      <span class="label">Expected graduation, B.S. Marketing with a Professional Selling Certificate</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <p>A few class projects that show how I think through a problem, from the numbers to the pitch.</p>
+    </div>
+    <a href="portfolio.html" class="btn btn-primary">View my portfolio</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Raya Sattem</p>
+    <div class="footer-links">
+      <a href="mailto:raysat113@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/raya-sattem" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

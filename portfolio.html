@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Raya Sattem</title>
+<meta name="description" content="A collection of Raya Sattem's class projects: cost analysis, strategic planning, and data dashboards.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="site-name">Raya Sattem</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <h1>Portfolio</h1>
+    <p>A few class projects that show how I think through a problem, from the numbers to the pitch.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 16px;">
+  <div class="wrap">
+    <div class="project-grid">
+
+      <a href="projects/fitpaw.html" class="project-card">
+        <div class="thumb" style="background-image:url('images/project1-cover.jpg');"><span>Cost analysis + pitch</span></div>
+        <div class="body">
+          <h3>FitPaw: Pricing &amp; Break-Even Analysis</h3>
+          <p>Mock Shark Tank project for an accounting course — competitor pricing research, full cost worksheet, and a product commercial.</p>
+          <span class="view-link">View project →</span>
+        </div>
+      </a>
+
+      <a href="projects/target-strategy.html" class="project-card">
+        <div class="thumb" style="background-image:url('images/project2-cover.jpg');"><span>Strategic planning</span></div>
+        <div class="body">
+          <h3>Target: Strategic Planning Recommendation</h3>
+          <p>Group presentation for a management course diagnosing employee morale and scheduling issues, with a feasible action plan.</p>
+          <span class="view-link">View project →</span>
+        </div>
+      </a>
+
+      <a href="projects/employee-dashboard.html" class="project-card">
+        <div class="thumb" style="background-image:url('images/project3-cover.jpg');"><span>Data dashboard</span></div>
+        <div class="body">
+          <h3>Interactive Employee Data Dashboard</h3>
+          <p>Excel dashboard for a business analytics course — pivot tables and sortable views built for someone who isn't an analyst.</p>
+          <span class="view-link">View project →</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Raya Sattem</p>
+    <div class="footer-links">
+      <a href="mailto:raysat113@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/raya-sattem" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

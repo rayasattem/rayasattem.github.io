@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Employee Data Dashboard — Raya Sattem</title>
+<meta name="description" content="An interactive Excel dashboard built with pivot tables and slicers to organize employee data by ID, team, position, and salary.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="../index.html" class="site-name">Raya Sattem</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../about.html">About</a>
+      <a href="../resume.html">Resume</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <a href="../portfolio.html" class="project-back">← Back to portfolio</a>
+    <span class="project-tag">Business Analytics Course · Excel Dashboard</span>
+    <h1>Interactive Employee Data Dashboard</h1>
+    <p>A pivot-table-driven Excel dashboard built to make a large employee dataset easy to sort, filter, and actually use, not just look at.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 16px;">
+  <div class="wrap">
+
+    <div class="project-stat-grid">
+      <div class="project-stat">
+        <span class="num">795</span>
+        <span class="label">Employee records in the dataset</span>
+      </div>
+      <div class="project-stat">
+        <span class="num">11</span>
+        <span class="label">Teams represented</span>
+      </div>
+      <div class="project-stat">
+        <span class="num">2</span>
+        <span class="label">Position levels: Entry &amp; Executive</span>
+      </div>
+      <div class="project-stat">
+        <span class="num">Top 5</span>
+        <span class="label">Highest-salaried employees surfaced per level</span>
+      </div>
+    </div>
+
+    <div class="project-columns" style="margin-top: 56px;">
+      <div>
+        <h2>The assignment</h2>
+        <p>For this business analytics and statistics course, we were given a raw employee dataset by our professor (nearly 800 records, covering ID, name, gender, start date, salary, team, and position) and asked to turn it into a usable dashboard in Excel. The goal was to make the data genuinely easy for someone else to explore, not just display it.</p>
+
+        <h2>What I built</h2>
+        <p>I built the dashboard around pivot tables and clickable buttons that let someone sort employees by Employee ID and instantly see their name, position, gender, salary, and team. A second dashboard page pulls out the top 5 highest-paid employees, split between Executive Level and Entry Level, and breaks that down further by team and gender, so patterns are easy to spot at a glance.</p>
+
+        <h2>What I want people to notice</h2>
+        <p>More than the Excel mechanics themselves, I wanted this project to show how I think about presenting data: organizing it so someone who isn't a data analyst can still use it easily and find what they need without digging.</p>
+
+        <h2>What I'd do differently</h2>
+        <div class="retro-block">
+          <p>If I rebuilt this, I'd adjust some of the visual/appearance choices and reorder the dashboard pages so the flow makes a bit more sense from the start.</p>
+        </div>
+      </div>
+
+      <aside>
+        <div class="side-panel">
+          <h3>Built with</h3>
+          <ul class="deliverables-list">
+            <li>Pivot tables</li>
+            <li>Slicer buttons for interactive filtering</li>
+            <li>Sort by Employee ID</li>
+            <li>Top-5 salary breakdown by level, team &amp; gender</li>
+          </ul>
+        </div>
+        <div class="side-panel">
+          <h3>Full file</h3>
+          <p style="margin: 0 0 12px; font-size: 0.92rem; color: var(--text-muted);">Open in Excel to try the sorting buttons and pivot tables yourself.</p>
+          <a href="../files/employee-dashboard.xlsx" download class="btn btn-outline" style="width: 100%; justify-content: center;">Download Excel file</a>
+        </div>
+      </aside>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Raya Sattem</p>
+    <div class="footer-links">
+      <a href="mailto:raysat113@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/raya-sattem" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>
